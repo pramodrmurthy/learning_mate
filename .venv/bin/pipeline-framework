@@ -1,0 +1,6 @@
+#!/Users/pramodramamurthy/Downloads/pipeline_framework/.venv/bin/python3.12
+import sys
+from pipeline_framework.__main__ import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())
